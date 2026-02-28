@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Switch1",
+        "id": 1,
+        "port": "COM11",
+        "baud": 115200,
+        "user": "admin",
+        "pass": "admin135"
+    },
+    {
+        "name": "Switch2",
+        "id": 2,
+        "port": "COM9",
+        "baud": 115200,
+        "user": "admin",
+        "pass": "aselsan123"
+    }
+]

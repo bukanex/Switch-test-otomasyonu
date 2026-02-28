@@ -1,0 +1,105 @@
+{
+    "test1": {
+        "commands": [
+            "2>configure terminal",
+            "2>interface ethernet lan1",
+            "2>ip address 10.10.10.5 255.255.255.0",
+            "1>configure terminal",
+            "1>interface ethernet 1",
+            "1>switchport mode access",
+            "1>switchport access vlan 1",
+            "1>exit",
+            "1>exit",
+            "1>configure terminal",
+            "1>interface ethernet 48",
+            "1>switchport mode access",
+            "1>switchport access vlan 1",
+            "1>exit",
+            "1>exit",
+            "ping",
+            "1>configure terminal",
+            "1>interface ethernet 1",
+            "1>switchport mode access",
+            "1>switchport access vlan 1",
+            "1>exit",
+            "1>exit",
+            "1>configure terminal",
+            "1>interface ethernet 48",
+            "1>switchport mode access",
+            "1>switchport access vlan 2",
+            "1>exit",
+            "1>exit",
+            "ping",
+            "1>configure terminal",
+            "1>interface ethernet 1",
+            "1>switchport mode access",
+            "1>switchport access vlan 2",
+            "1>exit",
+            "1>exit",
+            "1>configure terminal",
+            "1>interface ethernet 48",
+            "1>switchport mode access",
+            "1>switchport access vlan 2",
+            "1>exit",
+            "1>exit",
+            "ping"
+        ]
+    },
+    "test2": {
+        "commands": [
+            "configure terminal",
+            "interface ethernet lan2",
+            "switchport mode access",
+            "switchport access vlan 2",
+            "exit",
+            "exit"
+        ]
+    },
+    "kaya": {
+        "commands": [
+            "configure terminal",
+            "interface ethernet 2",
+            "switchport mode access",
+            "switchport access vlan 1",
+            "exit",
+            "exit",
+            "configure terminal",
+            "interface ethernet 1",
+            "switchport mode access",
+            "switchport access vlan 2",
+            "exit",
+            "exit"
+        ]
+    },
+    "showint": {
+        "commands": [
+            "ALL>show ip interface brief",
+            "ALL>show ip interface brief"
+        ]
+    },
+    "yedek": {
+        "commands": [
+            "ALL>configure terminal",
+            "ALL>interface ethernet 1",
+            "ALL>switchport mode access",
+            "ALL>switchport access vlan 1",
+            "ALL>exit",
+            "ALL>exit",
+            "ping",
+            "ALL>configure terminal",
+            "ALL>interface ethernet 1",
+            "ALL>switchport mode access",
+            "ALL>switchport access vlan 2",
+            "ALL>exit",
+            "ALL>exit",
+            "ping",
+            "ALL>configure terminal",
+            "ALL>interface ethernet 2",
+            "ALL>switchport mode access",
+            "ALL>switchport access vlan 2",
+            "ALL>exit",
+            "ALL>exit",
+            "ping"
+        ]
+    }
+}
